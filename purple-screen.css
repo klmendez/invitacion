@@ -1,0 +1,130 @@
+/* Composición definitiva del título completo en la pantalla morada. */
+.scene-title .title-content {
+  display: flex;
+  width: min(100%, 1180px);
+  min-height: 80vh;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+}
+
+.scene-title .project-lockup {
+  display: flex;
+  width: 100%;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin: 0;
+}
+
+.scene-title .project-line {
+  display: block;
+  width: 100%;
+  margin: 0;
+  color: var(--ink);
+  font: 800 clamp(2.2rem, 5vw, 5.4rem)/0.92 var(--sans);
+  letter-spacing: -0.055em;
+  white-space: nowrap;
+}
+
+.scene-title .project-line.light-line {
+  color: var(--paper);
+}
+
+.scene-title .project-line:last-of-type {
+  box-sizing: border-box;
+  padding-inline: 0.12em;
+  font-size: clamp(2rem, 4.5vw, 4.8rem);
+}
+
+.scene-title .project-line .model-word {
+  display: inline-block;
+  width: auto;
+  max-width: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  white-space: nowrap;
+}
+
+.scene-title .project-lockup b {
+  display: block;
+  width: clamp(70px, 14%, 150px);
+  height: 8px;
+  flex: 0 0 auto;
+  margin: clamp(1.25rem, 3vh, 2.5rem) 0 0;
+  background: var(--lime);
+}
+
+.scene-title .title-foot {
+  width: 100%;
+  flex: 0 0 auto;
+  margin: 0;
+  padding-top: clamp(1rem, 2vh, 1.5rem);
+  border-top-color: rgba(17, 21, 29, 0.45);
+  text-align: left;
+}
+
+.scene-title .title-foot span:last-child {
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .scene-title {
+    padding: max(3.8rem, env(safe-area-inset-top)) 7vw max(1.8rem, env(safe-area-inset-bottom));
+  }
+
+  .scene-title .title-content {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .scene-title .eyebrow {
+    display: none;
+  }
+
+  .scene-title .project-line {
+    font-size: clamp(1.45rem, 6.9vw, 2.3rem);
+    line-height: 0.94;
+    letter-spacing: -0.045em;
+  }
+
+  .scene-title .project-line:last-of-type {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 0.2rem;
+    font-size: clamp(1.15rem, 5.8vw, 1.9rem);
+    letter-spacing: -0.035em;
+  }
+
+  .scene-title .project-lockup b {
+    width: 24%;
+    height: 6px;
+    margin-top: clamp(1rem, 2.5vh, 1.6rem);
+  }
+
+  .scene-title .title-foot {
+    gap: 0.75rem;
+    font-size: clamp(0.48rem, 2.15vw, 0.66rem);
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 340px), (max-height: 650px) {
+  .scene-title .project-line {
+    font-size: clamp(1.25rem, 6.2vw, 1.65rem);
+  }
+
+
+  .scene-title .project-line:last-of-type {
+    font-size: 1.08rem;
+  }
+
+  .scene-title .project-lockup b {
+    margin-top: 0.75rem;
+  }
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11151d">
+  <title>Una invitación para escuchar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="purple-screen.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <button class="playback-control" id="playbackControl" type="button" aria-label="Pausar experiencia" aria-pressed="false">
+    <svg class="icon pause-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg>
+    <svg class="icon play-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></svg>
+  </button>
+  <main id="invitation">
+    <section class="scene scene-intro active" id="entrada">
+      <div class="noise"></div>
+      <div class="scene-content intro-content reveal">
+        <p class="eyebrow">KAREN & ANGIEE <span>/</span> 2026</p>
+        <div class="sound-mark" aria-label="Onda sonora decorativa"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h1 class="typewriter-title"><span>¿Listo para</span><span><em>escuchar</em> Popayán</span><span>de otra manera?</span></h1>
+        <button class="primary-button enter-button" data-scroll="introduccion">Comenzar <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+      </div>
+      <div class="corner-label">INVITACIÓN<br>SONORA No. 01</div>
+      <div class="brand-pair intro-brands"><img src="unimayor.png" alt="Institución Universitaria Colegio Mayor del Cauca"><img src="mantra.png" alt="Mantra"></div>
+    </section>
+
+    <section class="scene scene-words" id="introduccion">
+      <div class="scene-content words-content reveal">
+        <p class="eyebrow">01 / UNA PREGUNTA</p>
+        <div class="word-sequence">
+          <p class="sequence-line">Hay sonidos que escuchamos<br>todos los días<span>…</span></p>
+          <p class="sequence-line">pero pocas veces nos preguntamos<br>cuánto <strong>valor</strong> tienen.</p>
+          <p class="sequence-line research-line">Después de meses de investigación,<br>datos, código, audio e imágenes<span>…</span></p>
+        </div>
+      </div>
+      <div class="side-note">SONIDO<br>COMO<br>PATRIMONIO</div>
+    </section>
+
+    <section class="scene scene-moment" id="momento">
+      <div class="scene-content moment-content reveal">
+        <p class="eyebrow">02 / EL MOMENTO</p>
+        <h2 aria-label="Llegó el momento de sustentar"><span class="moment-line">Llegó el</span><span class="moment-line">momento de</span><em class="moment-line">sustentar.<svg class="icon graduation-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 10 9-5 9 5-9 5-9-5Z"/><path d="M7 12.5V17c3 2.2 7 2.2 10 0v-4.5M21 10v6"/></svg></em></h2>
+      </div>
+    </section>
+
+    <section class="scene scene-title" id="trabajo">
+      <div class="scene-content title-content reveal">
+        <p class="eyebrow">03 / SUSTENTACIÓN DE TRABAJO DE GRADO</p>
+        <div class="deep-lockup project-lockup" aria-label="Modelo de deep learning para la valoración monetaria de los servicios ecosistémicos del paisaje sonoro en áreas urbanas">
+          <strong class="project-line"><span class="model-word">MODELO</span> <span class="model-word">DE</span></strong>
+          <strong class="project-line light-line"><span class="model-word">DEEP</span> <span class="model-word">LEARNING</span></strong>
+          <strong class="project-line"><span class="model-word">PARA</span> <span class="model-word">LA</span></strong>
+          <strong class="project-line light-line"><span class="model-word">VALORACIÓN</span></strong>
+          <strong class="project-line"><span class="model-word">MONETARIA</span> <span class="model-word">DE</span></strong>
+          <strong class="project-line light-line"><span class="model-word">LOS</span> <span class="model-word">SERVICIOS</span></strong>
+          <strong class="project-line"><span class="model-word">ECOSISTÉMICOS</span></strong>
+          <strong class="project-line light-line"><span class="model-word">DEL</span> <span class="model-word">PAISAJE</span></strong>
+          <strong class="project-line"><span class="model-word">SONORO</span> <span class="model-word">EN</span></strong>
+          <strong class="project-line light-line"><span class="model-word">ÁREAS</span> <span class="model-word">URBANAS</span></strong>
+          <b></b>
+        </div>
+        <div class="title-foot"><span>INGENIERÍA INFORMÁTICA</span><span>POPAYÁN / COLOMBIA</span></div>
+      </div>
+    </section>
+
+    <section class="scene scene-people" id="nosotras">
+      <div class="people-watermark" aria-hidden="true"><div><span>Karen</span><span>Karen</span><span>Karen</span><span>Karen</span><span>Karen</span></div><div><span>Angiee</span><span>Angiee</span><span>Angiee</span><span>Angiee</span><span>Angiee</span></div></div>
+      <div class="people-photo">
+        <img src="karen%20y%20angiee.png" width="2025" height="2531" loading="lazy" decoding="async" alt="Karen y Angiee, expositoras del trabajo de grado">
+      </div>
+      <div class="person-label karen-label"><strong>Karen</strong><span>Karen Liseth Méndez Quilindo</span></div>
+      <div class="person-label angiee-label"><strong>Angiee</strong><span>Angiee Vanessa Argote Uni</span></div>
+      <div class="scene-content people-content reveal">
+        <p class="eyebrow">04 / QUIÉNES PRESENTAN</p>
+        <p class="presented">PRESENTA:</p>
+        <h2 class="people-heading">Karen <em>&</em> Angiee</h2>
+      </div>
+      <div class="people-footer">
+        <div class="people-logo-slots" aria-label="Espacios reservados para logos">
+          <img class="unimayor-logo" src="unimayor.png" loading="lazy" decoding="async" alt="Institución Universitaria Colegio Mayor del Cauca">
+          <img class="mantra-logo" src="mantra.png" loading="lazy" decoding="async" alt="Mantra">
+        </div>
+        <div class="people-institution">Institución Universitaria Colegio Mayor del Cauca<br>Facultad de Ingeniería · Programa de Ingeniería Informática<br><span>Popayán, Cauca · 2026</span></div>
+      </div>
+    </section>
+
+    <section class="scene scene-evaluators" id="evaluadores">
+      <div class="scene-content evaluators-content reveal">
+        <p class="eyebrow">05 / LA MIRADA EXTERNA</p>
+        <p class="intro-small">Nuestro trabajo será<br>evaluado por</p>
+        <div class="names"><h2>Juan José<br><em>Caiza</em></h2><span class="plus">+</span><h2>Carlos<br><em>Ruiz</em></h2></div>
+      </div>
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    </section>
+
+    <section class="scene scene-invite" id="invitacion">
+      <div class="scene-content invite-content reveal">
+        <p class="eyebrow">06 / UNA FECHA PARA COMPARTIR</p>
+        <h2>Queremos compartir<br>contigo <em>este momento.</em></h2>
+        <p class="invite-copy">Te invitamos a acompañarnos en la sustentación<br>de nuestro trabajo de grado.</p>
+        <div class="details"><div><span>FECHA</span><strong>Jueves 3 de septiembre<br>de 2026</strong></div><div><span>HORA</span><strong>2:00 p. m.</strong></div><div><span>LUGAR</span><strong>Por confirmar</strong></div></div>
+      </div>
+    </section>
+
+    <section class="scene scene-countdown" id="cuenta">
+      <div class="scene-content countdown-content reveal">
+        <p class="eyebrow">07 / EL MOMENTO SE ACERCA</p>
+        <p class="count-label">Faltan…</p>
+        <div class="countdown" aria-label="Cuenta regresiva"><div><strong id="days">00</strong><span>días</span></div><b>:</b><div><strong id="hours">00</strong><span>horas</span></div><b>:</b><div><strong id="minutes">00</strong><span>minutos</span></div><b>:</b><div><strong id="seconds">00</strong><span>segundos</span></div></div>
+      </div>
+    </section>
+
+    <section class="scene scene-rsvp" id="registro">
+      <div class="scene-content rsvp-content reveal">
+        <p class="eyebrow">08 / TU RESPUESTA</p>
+        <div class="form-event-details"><div><span>Fecha</span><strong>Jueves 3 de septiembre de 2026</strong></div><div><span>Hora</span><strong>2:00 p. m.</strong></div><div><span>Lugar</span><strong>Por confirmar</strong></div></div>
+        <div class="form-countdown" aria-label="Cuenta regresiva para la sustentación"><p>Faltan</p><div><strong id="formDays">00</strong><span>días</span></div><b>:</b><div><strong id="formHours">00</strong><span>horas</span></div><b>:</b><div><strong id="formMinutes">00</strong><span>min</span></div><b>:</b><div><strong id="formSeconds">00</strong><span>seg</span></div></div>
+        <h2>¿Nos<br><em>acompañas?</em></h2>
+        <form id="rsvpForm" name="confirmaciones" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="confirmaciones">
+          <p class="honeypot" aria-hidden="true"><label>No llenar este campo<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label>Nombre completo<input required name="name" autocomplete="name" placeholder="Escribe tu nombre"></label>
+          <label>Correo o teléfono <small>opcional</small><input name="contact" autocomplete="email" placeholder="¿Cómo te contactamos?"></label>
+          <div class="form-row"><label>¿Asistirás?<select required name="attendance"><option value="">Selecciona</option><option>Sí, allí estaré</option><option>Aún no lo sé</option><option>No podré asistir</option></select></label><label>Acompañantes<input required name="guests" type="number" min="0" max="8" value="0"></label></div>
+          <button class="primary-button" type="submit">Confirmar asistencia <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+        </form>
+        <div class="success" id="success" hidden><span class="check"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><h3>¡Tu asistencia ha sido registrada!</h3><p>Nos vemos en la sustentación.</p></div>
+      </div>
+    </section>
+
+    <section class="scene scene-final" id="final">
+      <div class="scene-content final-content reveal"><div class="sound-mark large"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="eyebrow">HASTA PRONTO</p><h2>Karen <span>&</span><br>Angiee</h2><p>Ingeniería Informática · 2026</p><div class="logos brand-pair"><img src="unimayor.png" loading="lazy" decoding="async" alt="Institución Universitaria Colegio Mayor del Cauca"><img src="mantra.png" loading="lazy" decoding="async" alt="Mantra"></div></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
