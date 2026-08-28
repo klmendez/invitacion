@@ -72,6 +72,24 @@
 }
 
 @media (max-width: 700px) {
+  html,
+  body {
+    overflow: hidden !important;
+    overscroll-behavior: none;
+  }
+
+  #invitation {
+    overflow-x: hidden !important;
+    overflow-y: hidden !important;
+    overscroll-behavior: none;
+    touch-action: none !important;
+  }
+
+  .scene {
+    contain: layout paint;
+    overflow: hidden !important;
+    scroll-snap-stop: always;
+  }
   .scene-title {
     padding: max(3.8rem, env(safe-area-inset-top)) 7vw max(1.8rem, env(safe-area-inset-bottom));
   }
