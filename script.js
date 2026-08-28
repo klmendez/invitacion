@@ -349,6 +349,13 @@ form.addEventListener('submit', async (event) => {
 
     if (!response.ok) throw new Error('No fue posible registrar la asistencia.');
 
+    const confirmationName = String(requestData.get('name') || 'Invitado/a').trim();
+    const randomValues = new Uint32Array(1);
+    crypto.getRandomValues(randomValues);
+    const confirmationCode = `INV-${randomValues[0].toString(36).slice(-6).toUpperCase().padStart(6, '0')}`;
+    document.querySelector('#guestName').textContent = confirmationName;
+    document.querySelector('#passCode').textContent = confirmationCode;
+
     form.hidden = true;
     success.hidden = false;
     success.animate([

@@ -269,6 +269,28 @@ body:not(.invitation-started) #invitation {
   border: 0 !important;
 }
 
+/* Invitación personal para presentar en portería. */
+.final-content { width: min(100%, 760px); }
+.entry-pass { width:100%; padding:clamp(1.5rem,4vw,3rem); color:var(--ink); background:var(--paper); border:1px solid rgba(243,240,232,.4); box-shadow:0 28px 80px rgba(0,0,0,.35); text-align:left; }
+.pass-top,.pass-bottom { display:flex; align-items:center; justify-content:space-between; gap:1rem; font-family:var(--mono); letter-spacing:.08em; }
+.pass-top { color:#64635e; font-size:.58rem; }
+.pass-top strong { color:var(--purple); }
+.pass-welcome { margin:clamp(2rem,5vh,3.5rem) 0 .5rem; color:#77756e; font:500 .7rem var(--mono); }
+.entry-pass #guestName { max-width:100%; margin:0; overflow-wrap:anywhere; color:var(--ink); font:800 clamp(2.7rem,7vw,6rem)/.9 var(--sans); letter-spacing:-.055em; }
+.pass-divider { width:28%; height:7px; margin:1.5rem 0; background:var(--lime); }
+.pass-instruction { margin-bottom:1.8rem; color:var(--purple); font:800 clamp(1.1rem,2.8vw,1.8rem)/1.05 var(--sans); }
+.pass-details { display:grid; grid-template-columns:1.3fr .8fr .9fr; gap:1rem; padding:1.2rem 0; border-top:1px solid #c9c5bb; border-bottom:1px solid #c9c5bb; }
+.pass-details div { display:grid; gap:.35rem; }
+.pass-details span { color:#77756e; font:500 .52rem var(--mono); text-transform:uppercase; }
+.pass-details strong { font:800 .76rem/1.25 var(--sans); }
+.pass-bottom { margin-top:1.3rem; }
+.pass-bottom>span { color:var(--purple); font-size:.72rem; font-weight:700; }
+.pass-bottom small { color:#77756e; font-size:.5rem; text-align:right; text-transform:uppercase; }
+.pass-brands { justify-content:flex-end; margin-top:1.5rem; padding:.8rem; background:var(--ink); }
+.pass-brands img:first-child { height:42px; }
+.pass-brands img:last-child { width:90px; }
+@media(max-width:700px){.scene-final{padding:max(1.2rem,env(safe-area-inset-top)) 6vw max(1.2rem,env(safe-area-inset-bottom))}.entry-pass{padding:clamp(1.15rem,5vw,1.6rem)}.entry-pass #guestName{font-size:clamp(2.35rem,11vw,4rem)}.pass-details{gap:.55rem}.pass-details strong{font-size:clamp(.58rem,2.5vw,.7rem)}.pass-brands img:first-child{height:34px}.pass-brands img:last-child{width:72px}}
+
 .enter-button::before {
   content: '';
   position: absolute;
