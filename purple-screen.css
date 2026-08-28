@@ -74,11 +74,19 @@
 @media (max-width: 700px) {
   html,
   body {
+    height: 100vh !important;
+    height: 100svh !important;
+    min-height: 100svh !important;
+    max-height: 100svh !important;
     overflow: hidden !important;
     overscroll-behavior: none;
   }
 
   #invitation {
+    height: 100vh !important;
+    height: 100svh !important;
+    min-height: 100svh !important;
+    max-height: 100svh !important;
     overflow-x: hidden !important;
     overflow-y: hidden !important;
     overscroll-behavior: none;
@@ -86,6 +94,10 @@
   }
 
   .scene {
+    height: 100vh !important;
+    height: 100svh !important;
+    min-height: 100svh !important;
+    max-height: 100svh !important;
     contain: layout paint;
     overflow: hidden !important;
     scroll-snap-stop: always;
